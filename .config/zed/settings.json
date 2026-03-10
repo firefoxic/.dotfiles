@@ -1,0 +1,141 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+    "project_panel": {
+        "dock": "left"
+    },
+    "inlay_hints": {
+        "show_background": false,
+        "show_other_hints": true,
+        "show_parameter_hints": true,
+        "show_type_hints": true,
+        "show_value_hints": true,
+        "enabled": false
+    },
+    "git_panel": {
+        "tree_view": true
+    },
+    "show_signature_help_after_edits": true,
+    "auto_signature_help": false,
+    "buffer_line_height": "comfortable",
+    "terminal": {
+        "shell": "system"
+    },
+    "agent": {
+        // "inline_assistant_model": {
+        //     "provider": "google",
+        //     "model": "gemini-3-flash-preview",
+        //     "enable_thinking": false
+        // },
+        // "default_model": {
+        //     "provider": "openai",
+        //     "model": "gpt-5-mini",
+        //     "enable_thinking": false
+        // },
+        "favorite_models": [],
+        "model_parameters": []
+    },
+    "agent_servers": {
+        "qwen-code": {
+            "type": "registry"
+        },
+        // "Qwen Code": {
+        //     "type": "custom",
+        //     "command": "qwen",
+        //     "args": ["--acp"],
+        //     "env": {}
+        // }
+    },
+    "context_servers": {
+        },
+    "autosave": "on_focus_change",
+    "buffer_font_fallbacks": ["Noto Color Emoji", "Noto Emoji"],
+    "buffer_font_family": "FiraCode Nerd Font Propo",
+    "buffer_font_size": 14,
+    "code_actions_on_format": {
+        "source.fixAll.oxc": true,
+        "source.fixAll.stylelint": true,
+    },
+    "current_line_highlight": "gutter",
+    "cursor_shape": "bar",
+    "formatter": {
+        "external": {
+            "command": "cat",
+        },
+    },
+    "icon_theme": "Material Icon Theme",
+    "indent_guides": {
+        "background_coloring": "disabled",
+        "coloring": "indent_aware",
+    },
+    "inline_code_actions": true,
+    // "languages": {
+    //     "JavaScript": {
+    //         "code_actions_on_format": {
+    //             "source.fixAll.oxc": true,
+    //         },
+    //     },
+    //     "TypeScript": {
+    //         "code_actions_on_format": {
+    //             "source.fixAll.oxc": true,
+    //         },
+    //     },
+    //     "CSS": {
+    //         "code_actions_on_format": {
+    //             "source.fixAll.stylelint": true,
+    //         },
+    //     },
+    // },
+    "language_servers": [
+        "emmet-language-server",
+        "json-language-server",
+        "oxlint",
+        "package-version-server",
+        "stylelint-lsp",
+        "typescript-language-server",
+        "vue-language-server",
+        "!eslint",
+        "!oxc",
+        "!oxfmt",
+        "!tailwindcss-language-server",
+        "!vtsls",
+        "!vscode-css-language-server",
+    ],
+    "lsp": {
+        "stylelint-lsp": {
+            "settings": {
+                "stylelint": {
+                    "validate": ["css", "postcss", "vue.js"]
+                }
+            }
+        }
+    },
+    "minimap": {
+        "thumb": "always",
+        "show": "never",
+    },
+    "prettier": {
+        "allowed": false
+    },
+    "rounded_selection": true,
+    "selection_highlight": true,
+    "soft_wrap": "editor_width",
+    "sticky_scroll": {
+        "enabled": true,
+    },
+    "tab_size": 4,
+    "theme": {
+        "mode": "system",
+        "light": "VSCode Modern Light",
+        "dark": "VSCode Modern Dark",
+    },
+    "ui_font_fallbacks": ["Noto Color Emoji", "Noto Emoji"],
+    "ui_font_family": "Adwaita Sans",
+    "ui_font_size": 15,
+}
