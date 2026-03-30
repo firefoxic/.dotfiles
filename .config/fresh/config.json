@@ -1,0 +1,25 @@
+{
+	"file_browser": {
+		"show_hidden": true
+	},
+	"editor": {
+		"whitespace_spaces_leading": true,
+		"whitespace_spaces_trailing": true,
+		"cursor_style": "blinking_bar"
+	},
+	"theme": "light",
+	"file_explorer": {
+		"show_gitignored": true,
+		"width": 0.25,
+		"show_hidden": true
+	},
+	"keybindings": [
+		{
+			"key": "k",
+			"modifiers": [
+				"ctrl"
+			],
+			"action": "delete_line"
+		}
+	]
+}
