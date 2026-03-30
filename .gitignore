@@ -1,0 +1,12 @@
+dist
+node_modules
+raw
+.project
+.agent
+.claude
+.qwen
+AGENTS.md
+QWEN.md
+Thumbs.db
+*.log*
+*local.fish
