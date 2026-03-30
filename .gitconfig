@@ -1,0 +1,25 @@
+[core]
+	filemode = false
+	autocrlf = input
+	safecrlf = false
+	excludesfile = ~/.gitignore
+[user]
+	email = firefoxic.dev@gmail.com
+	name = firefoxic
+[init]
+	defaultBranch = main
+[push]
+	default = current
+[pull]
+	rebase = true
+[rebase]
+	updateRefs = true
+[merge]
+	conflictstyle = diff3
+[rerere]
+	enabled = true
+[commit]
+	verbose = true
+[gui]
+	fontui = -family \"Fira Sans\" -size 12 -weight normal -slant roman -underline 0 -overstrike 0
+	fontdiff = -family \"Fira Code\" -size 12 -weight normal -slant roman -underline 0 -overstrike 0
