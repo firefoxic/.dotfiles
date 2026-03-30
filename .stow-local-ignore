@@ -1,0 +1,9 @@
+^\.git
+^\.github
+\.swp$
+\.bak$
+.*\.sh
+.*\.md
+.*\.png
+.*\.webp
+.*\.avif
