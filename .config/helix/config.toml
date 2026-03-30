@@ -1,0 +1,35 @@
+theme = "onelight"
+
+[editor]
+text-width = 0
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[editor.file-picker]
+hidden = false
+
+[editor.whitespace]
+render = "all"
+# or control each character
+# [editor.whitespace.render]
+
+[editor.whitespace.characters]
+space = "·"
+nbsp = "⍽"
+nnbsp = "␣"
+tab = "→"
+newline = "⏎"
+
+[editor.indent-guides]
+render = true
+character = "▏" # Some characters that work well: "▏", "┆", "┊", "⸽"
+skip-levels = 1
+
+[editor.soft-wrap]
+enable = true
+max-wrap = 20 # increase value to reduce forced mid-word wrapping
+max-indent-retain = 40
+wrap-indicator = ""  # set wrap-indicator to "" to hide it
